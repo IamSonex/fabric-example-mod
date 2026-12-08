@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "menusneak",
+  "version": "${version}",
+  "name": "Menu Sneak",
+  "description": "Stay sneaking while menus are open.",
+  "environment": "client",
+  "mixins": ["menusneak.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21"
+  }
+}
